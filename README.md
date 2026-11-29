@@ -74,11 +74,11 @@ with basic Minecraft Java Plugins in 2019 and now I also make Discord Bots and o
  ⚡ **Recent Github Activity**
 
 <!--RECENT_ACTIVITY:start-->
-1. ❗️ Opened issue [#591](https://github.com/code0-tech/cygnus/issues/591) in [code0-tech/cygnus](https://github.com/code0-tech/cygnus)<br>
-2. ❗️ Opened issue [#590](https://github.com/code0-tech/cygnus/issues/590) in [code0-tech/cygnus](https://github.com/code0-tech/cygnus)<br>
-3. ❗️ Opened issue [#444](https://github.com/code0-tech/sculptor/issues/444) in [code0-tech/sculptor](https://github.com/code0-tech/sculptor)<br>
-4. ❗️ Opened issue [#1430](https://github.com/code0-tech/sagittarius/issues/1430) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
-5. 👍 Approved [#1290](https://github.com/code0-tech/reticulum/pull/1290#pullrequestreview-6094876164) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
+1. 👍 Approved [#562](https://github.com/code0-tech/mensa/pull/562#pullrequestreview-6104075456) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+2. 👍 Approved [#549](https://github.com/code0-tech/mensa/pull/549#pullrequestreview-6103867147) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+3. ✔️ Closed issue [#11](https://github.com/code0-tech/pyxis/issues/11) in [code0-tech/pyxis](https://github.com/code0-tech/pyxis)<br>
+4. 💪 Opened PR [#38](undefined) in [code0-tech/pyxis](https://github.com/code0-tech/pyxis)<br>
+5. ❗️ Opened issue [#446](https://github.com/code0-tech/sculptor/issues/446) in [code0-tech/sculptor](https://github.com/code0-tech/sculptor)<br>
 <!--RECENT_ACTIVITY:end-->
 
  ⚡ **My Week**
