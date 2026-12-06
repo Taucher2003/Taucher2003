@@ -74,11 +74,11 @@ with basic Minecraft Java Plugins in 2019 and now I also make Discord Bots and o
  ⚡ **Recent Github Activity**
 
 <!--RECENT_ACTIVITY:start-->
-1. ✔️ Closed issue [#1430](https://github.com/code0-tech/sagittarius/issues/1430) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
-2. 👍 Approved [#581](https://github.com/code0-tech/mensa/pull/581#pullrequestreview-6203603424) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-3. 💪 Opened PR [#14](undefined) in [devcordde/adventofcode-26](https://github.com/devcordde/adventofcode-26)<br>
-4. 💪 Opened PR [#13](undefined) in [devcordde/adventofcode-26](https://github.com/devcordde/adventofcode-26)<br>
-5. 🔱 Forked [Taucher2003/adventofcode-26](https://github.com/Taucher2003/adventofcode-26) from [devcordde/adventofcode-26](https://github.com/devcordde/adventofcode-26)<br>
+1. 👍 Approved [#1442](https://github.com/code0-tech/sagittarius/pull/1442#pullrequestreview-6211623612) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
+2. 👍 Approved [#1441](https://github.com/code0-tech/sagittarius/pull/1441#pullrequestreview-6211477127) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
+3. 👍 Approved [#1409](https://github.com/code0-tech/sagittarius/pull/1409#pullrequestreview-6211474298) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
+4. 👍 Approved [#1436](https://github.com/code0-tech/sagittarius/pull/1436#pullrequestreview-6211410825) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
+5. 👍 Approved [#1439](https://github.com/code0-tech/sagittarius/pull/1439#pullrequestreview-6211380586) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
 <!--RECENT_ACTIVITY:end-->
 
  ⚡ **My Week**
