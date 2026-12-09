@@ -74,11 +74,11 @@ with basic Minecraft Java Plugins in 2019 and now I also make Discord Bots and o
  ⚡ **Recent Github Activity**
 
 <!--RECENT_ACTIVITY:start-->
-1. 👍 Approved [#1442](https://github.com/code0-tech/sagittarius/pull/1442#pullrequestreview-6211623612) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
-2. 👍 Approved [#1441](https://github.com/code0-tech/sagittarius/pull/1441#pullrequestreview-6211477127) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
-3. 👍 Approved [#1409](https://github.com/code0-tech/sagittarius/pull/1409#pullrequestreview-6211474298) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
-4. 👍 Approved [#1436](https://github.com/code0-tech/sagittarius/pull/1436#pullrequestreview-6211410825) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
-5. 👍 Approved [#1439](https://github.com/code0-tech/sagittarius/pull/1439#pullrequestreview-6211380586) in [code0-tech/sagittarius](https://github.com/code0-tech/sagittarius)<br>
+1. 👍 Approved [#1333](https://github.com/code0-tech/reticulum/pull/1333#pullrequestreview-6269424807) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
+2. 👍 Approved [#573](https://github.com/code0-tech/mensa/pull/573#pullrequestreview-6267599637) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+3. 👍 Approved [#1315](https://github.com/code0-tech/reticulum/pull/1315#pullrequestreview-6266732007) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
+4. 👍 Approved [#1317](https://github.com/code0-tech/reticulum/pull/1317#pullrequestreview-6266720919) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
+5. 👍 Approved [#1314](https://github.com/code0-tech/reticulum/pull/1314#pullrequestreview-6266714017) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
 <!--RECENT_ACTIVITY:end-->
 
  ⚡ **My Week**
