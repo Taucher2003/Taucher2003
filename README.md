@@ -74,11 +74,11 @@ with basic Minecraft Java Plugins in 2019 and now I also make Discord Bots and o
  ⚡ **Recent Github Activity**
 
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#588](undefined) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-2. 👍 Approved [#186](https://github.com/code0-tech/telescopium/pull/186#pullrequestreview-6283866541) in [code0-tech/telescopium](https://github.com/code0-tech/telescopium)<br>
-3. 👍 Approved [#1333](https://github.com/code0-tech/reticulum/pull/1333#pullrequestreview-6269424807) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
-4. 👍 Approved [#573](https://github.com/code0-tech/mensa/pull/573#pullrequestreview-6267599637) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-5. 👍 Approved [#1315](https://github.com/code0-tech/reticulum/pull/1315#pullrequestreview-6266732007) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
+1. 💪 Opened PR [#593](undefined) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+2. 💪 Opened PR [#592](undefined) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+3. 💪 Opened PR [#590](undefined) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+4. 💪 Opened PR [#197](undefined) in [code0-tech/monoceros](https://github.com/code0-tech/monoceros)<br>
+5. 💪 Opened PR [#196](undefined) in [code0-tech/monoceros](https://github.com/code0-tech/monoceros)<br>
 <!--RECENT_ACTIVITY:end-->
 
  ⚡ **My Week**
