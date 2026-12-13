@@ -86,11 +86,11 @@ with basic Minecraft Java Plugins in 2019 and now I also make Discord Bots and o
 <!--START_SECTION:waka-->
 
 ```txt
-Ruby                 2 hrs 23 mins         ██████████▒░░░░░░░░░░░░░░   41.58 %
-YAML                 1 hr 15 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.82 %
-Java                 1 hr 15 mins          █████▒░░░░░░░░░░░░░░░░░░░   21.81 %
-Terraform            24 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.96 %
-Text                 13 mins               █░░░░░░░░░░░░░░░░░░░░░░░░   03.82 %
+YAML                 2 hrs 52 mins         ███████████░░░░░░░░░░░░░░   44.44 %
+Terraform            1 hr 37 mins          ██████▒░░░░░░░░░░░░░░░░░░   25.00 %
+Java                 1 hr 15 mins          █████░░░░░░░░░░░░░░░░░░░░   19.36 %
+Docker               10 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.67 %
+Ruby                 9 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.38 %
 ```
 
 <!--END_SECTION:waka-->
