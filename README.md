@@ -74,11 +74,11 @@ with basic Minecraft Java Plugins in 2019 and now I also make Discord Bots and o
  ⚡ **Recent Github Activity**
 
 <!--RECENT_ACTIVITY:start-->
-1. ✔️ Closed issue [#568](https://github.com/code0-tech/mensa/issues/568) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-2. 👍 Approved [#641](https://github.com/code0-tech/mensa/pull/641#pullrequestreview-6515249727) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-3. ✔️ Closed issue [#39](https://github.com/code0-tech/pyxis/issues/39) in [code0-tech/pyxis](https://github.com/code0-tech/pyxis)<br>
-4. 💪 Opened PR [#41](undefined) in [code0-tech/pyxis](https://github.com/code0-tech/pyxis)<br>
-5. 👍 Approved [#640](https://github.com/code0-tech/mensa/pull/640#pullrequestreview-6511201952) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+1. 👍 Approved [#97](https://github.com/code0-tech/telescopium/pull/97#pullrequestreview-6516160836) in [code0-tech/telescopium](https://github.com/code0-tech/telescopium)<br>
+2. 👍 Approved [#148](https://github.com/code0-tech/telescopium/pull/148#pullrequestreview-6516158739) in [code0-tech/telescopium](https://github.com/code0-tech/telescopium)<br>
+3. 👍 Approved [#175](https://github.com/code0-tech/telescopium/pull/175#pullrequestreview-6515977453) in [code0-tech/telescopium](https://github.com/code0-tech/telescopium)<br>
+4. 👍 Approved [#195](https://github.com/code0-tech/monoceros/pull/195#pullrequestreview-6515973253) in [code0-tech/monoceros](https://github.com/code0-tech/monoceros)<br>
+5. 👍 Approved [#187](https://github.com/code0-tech/monoceros/pull/187#pullrequestreview-6515971836) in [code0-tech/monoceros](https://github.com/code0-tech/monoceros)<br>
 <!--RECENT_ACTIVITY:end-->
 
  ⚡ **My Week**
