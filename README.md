@@ -74,11 +74,11 @@ with basic Minecraft Java Plugins in 2019 and now I also make Discord Bots and o
  ⚡ **Recent Github Activity**
 
 <!--RECENT_ACTIVITY:start-->
-1. 👍 Approved [#524](https://github.com/code0-tech/mensa/pull/524#pullrequestreview-6508422863) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-2. 👍 Approved [#604](https://github.com/code0-tech/mensa/pull/604#pullrequestreview-6508303387) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-3. 👍 Approved [#626](https://github.com/code0-tech/mensa/pull/626#pullrequestreview-6508200455) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-4. 👍 Approved [#625](https://github.com/code0-tech/mensa/pull/625#pullrequestreview-6508005965) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-5. 👍 Approved [#627](https://github.com/code0-tech/mensa/pull/627#pullrequestreview-6507876054) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+1. 👍 Approved [#640](https://github.com/code0-tech/mensa/pull/640#pullrequestreview-6511201952) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+2. 💪 Opened PR [#40](undefined) in [code0-tech/pyxis](https://github.com/code0-tech/pyxis)<br>
+3. 👍 Approved [#524](https://github.com/code0-tech/mensa/pull/524#pullrequestreview-6508422863) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+4. 👍 Approved [#604](https://github.com/code0-tech/mensa/pull/604#pullrequestreview-6508303387) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+5. 👍 Approved [#626](https://github.com/code0-tech/mensa/pull/626#pullrequestreview-6508200455) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
 <!--RECENT_ACTIVITY:end-->
 
  ⚡ **My Week**
