@@ -74,11 +74,11 @@ with basic Minecraft Java Plugins in 2019 and now I also make Discord Bots and o
  ⚡ **Recent Github Activity**
 
 <!--RECENT_ACTIVITY:start-->
-1. 👍 Approved [#645](https://github.com/code0-tech/mensa/pull/645#pullrequestreview-6537008834) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-2. 👍 Approved [#644](https://github.com/code0-tech/mensa/pull/644#pullrequestreview-6533475287) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-3. 👍 Approved [#643](https://github.com/code0-tech/mensa/pull/643#pullrequestreview-6533424346) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
-4. ✔️ Closed issue [#1279](https://github.com/code0-tech/reticulum/issues/1279) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
-5. 💪 Opened PR [#1367](undefined) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
+1. 👍 Approved [#646](https://github.com/code0-tech/mensa/pull/646#pullrequestreview-6546334648) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+2. 👍 Approved [#645](https://github.com/code0-tech/mensa/pull/645#pullrequestreview-6537008834) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+3. 👍 Approved [#644](https://github.com/code0-tech/mensa/pull/644#pullrequestreview-6533475287) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+4. 👍 Approved [#643](https://github.com/code0-tech/mensa/pull/643#pullrequestreview-6533424346) in [code0-tech/mensa](https://github.com/code0-tech/mensa)<br>
+5. ✔️ Closed issue [#1279](https://github.com/code0-tech/reticulum/issues/1279) in [code0-tech/reticulum](https://github.com/code0-tech/reticulum)<br>
 <!--RECENT_ACTIVITY:end-->
 
  ⚡ **My Week**
